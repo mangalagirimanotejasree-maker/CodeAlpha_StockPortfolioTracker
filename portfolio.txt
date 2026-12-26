@@ -1,0 +1,6 @@
+Stock Portfolio Report
+---------------------
+AAPL - Quantity: 7, Investment: 1260
+TSLA - Quantity: 3, Investment: 750
+
+Total Investment: 2010
